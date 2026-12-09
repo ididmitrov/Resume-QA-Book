@@ -12,6 +12,17 @@
 - Mutation Testing — мутанти и Stryker
 - Web Services — HTTP, REST, auth и Swagger
 - API Testing with Postman — заявки, скриптове и среди
+- API Testing with C# — RestSharp, JSON и NUnit
+- Performance Testing — видове товар, метрики и инструменти
+- Continuous Integration — пайплайн, GitHub Actions и Jenkins
+- Logging and Reporting — логове, TRX, артефакти и Allure
+
+Покрити практики:
+
+- Exam Prep I с Postman и Newman
+- Упражнение JMeter
+- Упражнение k6
+- Exam Prep I с RestSharp и GitHub Actions
 
 ## Какво качваш в GitHub
 
@@ -19,7 +30,7 @@
 
 - `index.html`
 - `css/`
-- `js/` (`lectures.js` са резюметата, `practice.js` е каталогът на подготовката за изпит, `sheets.js` е текстът на задачите с насоки и решения, `markdown.js` ги рендира, `app.js` е логиката)
+- `js/` (`lectures.js` и `lectures-more.js` са резюметата, `practice.js` е каталогът на подготовката, `sheets.js` и `sheets-more.js` са текстът на задачите с насоки и решения, `markdown.js` ги рендира, `app.js` е логиката)
 - `.nojekyll`
 - `.gitignore`
 - `README.md`

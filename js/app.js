@@ -139,7 +139,7 @@
   function renderHeader() {
     const modes = [
       ["lectures", "Лекции"],
-      ["practice", "Подготовка"],
+      ["practice", "Практика"],
     ]
       .map(
         ([id, label]) => `
